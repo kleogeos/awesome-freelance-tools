@@ -30,6 +30,8 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 - [contract-checklist-cli](https://github.com/kleogeos/contract-checklist-cli) — scan a freelance contract for commonly-missing clauses (scope, IP ownership, termination, payment terms). Not legal advice.
 - [Dropbox Sign](https://sign.dropbox.com/) (formerly HelloSign) — free tier covers a handful of e-signatures per month, useful for occasional contract signing.
 
+- [FORM / FIGURE](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/) — free Norwegian-language browser quote builder for freelancers, with itemized prices, VAT, discounts, estimated hourly fee, local project JSON and customer HTML export. No signup; optional paid offline pack (maker).
+
 ## Time Tracking & Rates
 
 - [freelance-time-cli](https://github.com/kleogeos/freelance-time-cli) — track billable hours per project, local JSON file, no cloud account.
