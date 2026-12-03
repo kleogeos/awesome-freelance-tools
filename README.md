@@ -17,6 +17,7 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 
 ## Invoicing & Payments
 
+- [Revzilo](https://revzilo.com/) — free to use, not a free trial: the $0 software plan includes unlimited customers and invoices, estimates and recurring invoice templates; optional paid plans and online payment-processing fees are separate. (maker)
 - [freelance-invoice-cli](https://github.com/kleogeos/freelance-invoice-cli) — generate a clean HTML invoice from a JSON file. Zero dependencies, no account.
 - [Wave](https://www.waveapps.com/) — free invoicing and accounting for small businesses (revenue comes from optional paid payment processing, not the software itself).
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — open-source, self-hostable invoicing and billing platform.
