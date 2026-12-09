@@ -66,6 +66,7 @@ Browser-based, no signup, no tracking:
 - [Self-employment tax estimator](https://kleogeos.github.io/freelancer-tools/self-employment-tax-estimator.html)
 - [USDT → RUB calculator](https://kleogeos.github.io/freelancer-tools/usdt-v-rubli-kalkulyator.html)
 - [Full list of free tools →](https://kleogeos.github.io/freelancer-tools/)
+- [Seller Tool Shed PayPal Fee Calculator](https://sellertoolshed.com/paypal-fee-calculator/) (maker) — Estimate the PayPal fee and net receipt with editable rate and fixed-fee inputs.
 
 ## Contributing
 
