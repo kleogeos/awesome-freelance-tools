@@ -43,6 +43,7 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 - [freelance-tax-cli](https://github.com/kleogeos/freelance-tax-cli) — estimate US self-employment tax (15.3%) on freelance net profit.
 - [IRS Free File](https://www.irs.gov/filing/free-file-do-your-federal-taxes-for-free) — free federal tax filing directly through the IRS for eligible incomes (US).
 - [UK self-employed tax calculator](https://theaitill.com/tools/free/self-employed-tax-calculator) — free browser calculator that estimates UK Income Tax and Class 4 National Insurance for sole traders, no signup. (maker)
+- [CapExDocket Section 179 calculator](https://capexdocket.pages.dev/section-179-calculator) — free browser calculator for a US equipment purchase: the Section 179 deduction after the dollar limit, phase-out and business income, then bonus depreciation and the MACRS years, plus the federal and state tax saved; the paid register does the whole year. (maker)
 
 ## Crypto Payments for Freelancers
 
