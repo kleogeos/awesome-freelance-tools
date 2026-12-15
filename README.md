@@ -65,6 +65,7 @@ Browser-based, no signup, no tracking:
 - [Contract clause checklist](https://kleogeos.github.io/freelancer-tools/contract-checklist.html)
 - [Self-employment tax estimator](https://kleogeos.github.io/freelancer-tools/self-employment-tax-estimator.html)
 - [USDT → RUB calculator](https://kleogeos.github.io/freelancer-tools/usdt-v-rubli-kalkulyator.html)
+- [CinchDollars Payout Fee & ROI Calculators](https://www.cinchdollars.com/tools) — free browser calculators comparing PayPal/Payoneer/Stripe payout fees, FX conversion spreads, and net hourly side-hustle ROI, no signup. (maker)
 - [Full list of free tools →](https://kleogeos.github.io/freelancer-tools/)
 
 ## Contributing
