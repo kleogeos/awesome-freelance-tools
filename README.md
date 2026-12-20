@@ -22,6 +22,7 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — open-source, self-hostable invoicing and billing platform.
 - [Invompt](https://invompt.com) — turn AI-host work into invoices you review before send; Continue as guest or OAuth via hosted MCP (free guest tier).
 - [Freelancer Invoice Aging Sample](https://github.com/SirMem/freelancer-invoice-aging-sample) — free spreadsheet sample with Current / 1–30 / 31–60 / 60+ aging buckets for freelancers chasing late invoices; free sample of a paid tracker, no license file in repo (maker).
+- [Invoice Late Fee Calculator](https://orbithill.com/tools/invoice-late-fee-calculator/) — free browser calculator that works out days overdue and the late fee on an unpaid invoice from flat, monthly or annual fee terms, and writes a reminder email to copy (maker).
 
 ## Proposals & Contracts
 
@@ -65,6 +66,7 @@ Browser-based, no signup, no tracking:
 - [Contract clause checklist](https://kleogeos.github.io/freelancer-tools/contract-checklist.html)
 - [Self-employment tax estimator](https://kleogeos.github.io/freelancer-tools/self-employment-tax-estimator.html)
 - [USDT → RUB calculator](https://kleogeos.github.io/freelancer-tools/usdt-v-rubli-kalkulyator.html)
+- [Payment Reminder Email Generator](https://orbithill.com/tools/payment-reminder-email-generator/) — free generator of payment reminder emails for five stages, from upcoming due date to final notice, in a friendly, polite or firm tone (maker).
 - [Full list of free tools →](https://kleogeos.github.io/freelancer-tools/)
 
 ## Contributing
