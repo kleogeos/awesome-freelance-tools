@@ -28,7 +28,8 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 - [freelance-proposal-cli](https://github.com/kleogeos/freelance-proposal-cli) — generate a client proposal/quote from a JSON file.
 - [freelance-contract-cli](https://github.com/kleogeos/freelance-contract-cli) — generate a plain-language services agreement (scope, payment, IP, termination) from a JSON file. Not legal advice.
 - [contract-checklist-cli](https://github.com/kleogeos/contract-checklist-cli) — scan a freelance contract for commonly-missing clauses (scope, IP ownership, termination, payment terms). Not legal advice.
-- [Dropbox Sign](https://sign.dropbox.com/) (formerly HelloSign) — free tier covers a handful of e-signatures per month, useful for occasional contract signing.
+- [Dropbox Sign](https://sign.dropbox.com/) (formerly HelloSign) - free tier covers a handful of e-signatures per month, useful for occasional contract signing.
+- [Freela Clara](https://freela-clara.deed.page/) — Brazilian Portuguese tools for freelance pricing, proposals, receipts and service contracts, no login. Free tier includes the pricing calculator and watermarked PDFs; Pro (contract, no watermark, pricing report) is a one-time paid upgrade in USDC on Base. (maker)
 
 ## Time Tracking & Rates
 
