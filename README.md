@@ -36,6 +36,7 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 - [freelance-rate-cli](https://github.com/kleogeos/freelance-rate-cli) — work out the hourly rate you need to charge to cover taxes, time off, and non-billable hours.
 - [Toggl Track](https://toggl.com/track/) — free tier time tracker with a long-running reputation in the freelance/agency world.
 - [Clockify](https://clockify.me/) — free, unlimited time tracking for individuals.
+- [Firmowid](https://firmowid.pl) — open-source (AGPL-3.0) time tracking with project costs and invoicing, for freelancers and small companies in Poland; free tier of a paid product (2 users, 3 projects). (maker)
 
 ## Expenses & Taxes
 
