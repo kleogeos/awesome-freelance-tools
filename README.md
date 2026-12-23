@@ -22,6 +22,7 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — open-source, self-hostable invoicing and billing platform.
 - [Invompt](https://invompt.com) — turn AI-host work into invoices you review before send; Continue as guest or OAuth via hosted MCP (free guest tier).
 - [Freelancer Invoice Aging Sample](https://github.com/SirMem/freelancer-invoice-aging-sample) — free spreadsheet sample with Current / 1–30 / 31–60 / 60+ aging buckets for freelancers chasing late invoices; free sample of a paid tracker, no license file in repo (maker).
+- [TurboEinstein Invoice & Quote PDF](https://turboeinstein.com/invoice/) — browser invoice and quote generator with line items, optional tax, discount and payment link; no account, runs locally in the browser (maker).
 
 ## Proposals & Contracts
 
@@ -29,6 +30,7 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 - [freelance-contract-cli](https://github.com/kleogeos/freelance-contract-cli) — generate a plain-language services agreement (scope, payment, IP, termination) from a JSON file. Not legal advice.
 - [contract-checklist-cli](https://github.com/kleogeos/contract-checklist-cli) — scan a freelance contract for commonly-missing clauses (scope, IP ownership, termination, payment terms). Not legal advice.
 - [Dropbox Sign](https://sign.dropbox.com/) (formerly HelloSign) — free tier covers a handful of e-signatures per month, useful for occasional contract signing.
+- [TurboEinstein Scope & Deposit Agreement](https://turboeinstein.com/scope/) — builds a one-page scope and deposit agreement PDF with deliverables, exclusions, revisions and deposit due; no account, runs locally in the browser (maker).
 
 ## Time Tracking & Rates
 
@@ -36,6 +38,7 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 - [freelance-rate-cli](https://github.com/kleogeos/freelance-rate-cli) — work out the hourly rate you need to charge to cover taxes, time off, and non-billable hours.
 - [Toggl Track](https://toggl.com/track/) — free tier time tracker with a long-running reputation in the freelance/agency world.
 - [Clockify](https://clockify.me/) — free, unlimited time tracking for individuals.
+- [TurboEinstein Freelance Rate & Tax Calculator](https://turboeinstein.com/rate-calc/) — works out a minimum hourly rate, day rate, project quote and quarterly tax set-aside from income and billable hours; no account, runs locally in the browser (maker).
 
 ## Expenses & Taxes
 
