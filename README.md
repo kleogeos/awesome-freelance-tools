@@ -37,6 +37,8 @@ Includes a set of zero-dependency CLIs I built and maintain ([kleogeos](https://
 - [Toggl Track](https://toggl.com/track/) — free tier time tracker with a long-running reputation in the freelance/agency world.
 - [Clockify](https://clockify.me/) — free, unlimited time tracking for individuals.
 
+- [Visual Timer](https://visualtimer.org) — free, browser-based visual countdown timer for focus blocks and client work sessions; no signup or install required (maker).
+
 ## Expenses & Taxes
 
 - [freelance-expense-cli](https://github.com/kleogeos/freelance-expense-cli) — track business expenses for tax reporting, local JSON file.
