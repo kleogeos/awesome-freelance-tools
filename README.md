@@ -66,6 +66,8 @@ Browser-based, no signup, no tracking:
 - [Self-employment tax estimator](https://kleogeos.github.io/freelancer-tools/self-employment-tax-estimator.html)
 - [USDT → RUB calculator](https://kleogeos.github.io/freelancer-tools/usdt-v-rubli-kalkulyator.html)
 - [Full list of free tools →](https://kleogeos.github.io/freelancer-tools/)
+- [Payment reminder generator](https://miracletools.studio/free/payment-reminders/) — copy-ready polite-to-firm payment reminder messages for overdue freelance invoices, no signup; free tool from a paid-kit store (maker).
+- [Late fee calculator](https://miracletools.studio/free/late-fee-calculator/) — late-payment interest and fees on an overdue invoice by amount, rate and days late, no signup; free tool from a paid-kit store (maker).
 
 ## Contributing
 
